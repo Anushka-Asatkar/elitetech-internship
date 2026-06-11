@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+/* ================= GLOBAL ================= */
+body {
+  background: #f8f9fc;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ================= BUTTONS ================= */
+.btn-primary {
+  background: linear-gradient(to right, #7c3aed, #5b21b6);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+
+.btn-secondary {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 12px 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #f3f4f6;
+}
+
+/* ================= CATEGORY ================= */
+.category-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.3s;
+  border: 1px solid #eee;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= FEATURE ================= */
+.feature-card {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid #eee;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* ================= COURSE ================= */
+.course-card {
+  background: white;
+  padding: 16px;
+  border-radius: 16px;
+  transition: 0.3s;
+  border: 1px solid #eee;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= FORM ================= */
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #7c3aed;
+}
+
+/* ================= ANIMATIONS ================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= GLASS EFFECT ================= */
+.glass {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* ================= SCROLL SMOOTH ================= */
+html {
+  scroll-behavior: smooth;
+}
